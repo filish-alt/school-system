@@ -4,7 +4,7 @@ WORKDIR /app
 
 # Cache dependencies
 COPY go.mod go.sum ./
-RUN go mod download
+RUN apk add --no-cache git && go mod download
 
 # Copy source
 COPY . ./
