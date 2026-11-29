@@ -13,3 +13,5 @@ services:
         value: release
       - key: GOVERSION
         value: "1.25.0"
+      - key: DB_PATH
+        value: /tmp/school.db
