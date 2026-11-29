@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: school-backend
+    env: go
+    buildCommand: go build -o server ./cmd/api
+    startCommand: ./server
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: PORT
+        value: "8081"
+      - key: GIN_MODE
+        value: release
