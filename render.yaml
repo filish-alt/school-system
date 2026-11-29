@@ -8,6 +8,8 @@ services:
       - key: JWT_SECRET
         generateValue: true
       - key: PORT
-        value: "8081"
+        value: "10000"
       - key: GIN_MODE
         value: release
+      - key: GOVERSION
+        value: "1.25.0"
